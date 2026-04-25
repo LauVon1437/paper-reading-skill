@@ -1,0 +1,6 @@
+interface:
+  display_name: "Paper Reading"
+  short_description: "从 AI 论文 PDF 生成详细中文图文阅读报告"
+  default_prompt: "Use $paper-reading to turn this paper PDF into a detailed Chinese Markdown and PDF reading report."
+policy:
+  allow_implicit_invocation: true

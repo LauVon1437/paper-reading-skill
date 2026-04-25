@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+.DS_Store
+.codex
+
+paper-reading/models/
+paper-reading/**/*.pt
+
+artifacts/
+paper_readable.md
+paper_readable.pdf
+paper_reading_context.md
+content.json
